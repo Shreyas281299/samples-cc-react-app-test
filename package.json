@@ -13,7 +13,8 @@
   },
   "resolutions": {
     "@momentum-design/components": "0.53.8",
-    "@momentum-design/icons": "0.17.0"
+    "@momentum-design/icons": "0.17.0",
+    "@momentum-design/brand-visuals": "0.10.0"
   },
   "dependencies": {
     "@babel/core": "^7.25.2",
@@ -21,7 +22,7 @@
     "@babel/preset-react": "^7.24.7",
     "@babel/preset-typescript": "^7.25.9",
     "@momentum-ui/react-collaboration": "26.197.0",
-    "@webex/cc-widgets": "^1.28.0-ccwidgets.126",
+    "@webex/cc-widgets": "1.28.0-ccwidgets.126",
     "babel-loader": "^9.2.1",
     "css-loader": "^7.1.2",
     "file-loader": "^6.2.0",

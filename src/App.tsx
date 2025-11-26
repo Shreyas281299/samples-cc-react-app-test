@@ -430,7 +430,7 @@ function App() {
             : "mds-theme-stable-darkWebex"
         }
       >
-        <IconProvider iconSet="momentum-icons">
+        <IconProvider>
           <div className="webexTheme">
             <h1>Contact Center Widgets in a React app</h1>
             {showLoader && (
@@ -607,8 +607,7 @@ function App() {
                       id="theme-checkbox"
                       value={currentTheme}
                       label="Dark Theme"
-                      // @ts-expect-error: error
-                      onchange={() => {
+                      onChange={() => {
                         setCurrentTheme(
                           currentTheme === "DARK" ? "LIGHT" : "DARK"
                         );
@@ -623,8 +622,7 @@ function App() {
                       aria-label="theme checkbox"
                       id="theme-checkbox"
                       label="Show Agent Profile"
-                      // @ts-expect-error: error
-                      onchange={() => {
+                      onChange={() => {
                         setShowAgentProfile(!showAgentProfile);
                       }}
                     />
@@ -633,8 +631,7 @@ function App() {
                       aria-label="theme checkbox"
                       id="theme-checkbox"
                       label="Do Station Logout"
-                      // @ts-expect-error: error
-                      onchange={() => {
+                      onChange={() => {
                         setDoStationLogout(!doStationLogout);
                       }}
                     />
@@ -643,8 +640,7 @@ function App() {
                       aria-label="integration env checkbox"
                       id="integration-env-checkbox"
                       label="Enable Integration Env"
-                      // @ts-expect-error: error
-                      onchange={() => {
+                      onChange={() => {
                         setintegrationEnv(!integrationEnv);
                       }}
                     />
